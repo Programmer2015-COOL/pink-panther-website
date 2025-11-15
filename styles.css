@@ -1,0 +1,17 @@
+body {
+  background-color: #d613bc;
+}
+.title {
+	color: #ddff00;
+	font-family: "Barriecito";
+}
+.sub-button {
+  background-color: red;
+  color: white;
+  border: none;
+  border-radius: 500px;
+  height: 63px;
+  width: 200px;
+  font-size: 30px;
+  cursor: pointer;
+}
